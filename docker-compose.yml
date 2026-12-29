@@ -26,8 +26,8 @@ services:
     restart: always
     volumes:
       - ./volumes/webauthn-proxy-config/config.yml:/opt/config/config.yml:ro
-      - ./volumes/webauthn-proxy-config/cooks.yml:/opt/config/cred-parts/cooks.yml:ro
-      - ./volumes/webauthn-proxy-config/users.yml:/opt/config/cred-parts/users.yml:ro
+      - ./volumes/webauthn-proxy-config/cooks.yml:/opt/config/cooks.yml:ro
+      - ./volumes/webauthn-proxy-config/users.yml:/opt/config/users.yml:ro
 
   webauthn-admin: # Inspired by https://github.com/dmotte/misc/tree/main/examples/docker-compose/sftpgo
     image: docker.io/drakkan/sftpgo:v2.7-alpine

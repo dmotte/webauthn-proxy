@@ -39,7 +39,7 @@ docker run --rm --log-driver=none docker.io/quiq/webauthn_proxy:0.1 -generate-se
 
 Create the `volumes/webauthn-proxy-config/users.yml` file starting from [`volumes/webauthn-proxy-config/users.sample.yml`](volumes/webauthn-proxy-config/users.sample.yml). You can leave the `user_credentials` dictionary empty (`{}`) for now, and you'll populate it later, once someone **registers** in your _WebAuthn Proxy_ instance.
 
-> **Note**: the _WebAuthn Proxy_ service will **restart automatically** whenever the `users.yml` file is changed.
+> **Note**: the _WebAuthn Proxy_ service will **restart automatically** whenever the `users.yml` file is changed. This can be configured via the `WEBAUTHN_PROXY_WRAPPER_WATCH` environment variable.
 
 ### Final steps
 
